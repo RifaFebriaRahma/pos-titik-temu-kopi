@@ -7,7 +7,7 @@
 
 ## Tentang Proyek
 
-Aplikasi **Point of Sales (POS)** dan manajemen kafe interaktif yang dibangun khusus untuk menyelesaikan Uji Kompetensi Teknis Web Programmer di Mediatama Web Indonesia. Aplikasi ini dirancang dengan pendekatan *Single-Page Application (SPA)*yang bersih, responsif, cepat, dan mandiri (_self-contained_).
+Aplikasi **Point of Sales (POS)** dan manajemen kafe interaktif yang dibangun khusus untuk menyelesaikan Uji Kompetensi Teknis Web Programmer di Mediatama Web Indonesia. Aplikasi ini dirancang dengan pendekatan *Single-Page Application (SPA)* yang bersih, responsif, cepat, dan mandiri (_self-contained_).
 
 ---
 
